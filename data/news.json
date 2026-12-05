@@ -1,7 +1,78 @@
 {
-  "updatedAt": "2026-12-05T12:57:01.569Z",
+  "updatedAt": "2026-12-05T21:11:57.719Z",
   "categories": {
-    "nasional": [],
+    "nasional": [
+      {
+        "title": "Herjun Atna yakin tampil maksimal dalam balapan kedua final ARRC 2026",
+        "link": "https://www.antaranews.com/berita/5901503/herjun-atna-yakin-tampil-maksimal-dalam-balapan-kedua-final-arrc-2026",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Pebalap Astra Honda Racing Team (AHRT) Herjun Atna Firdaus yakin tampil maksimal dalam kelas Supersport 600 (SS600), ...",
+        "published": "2026-12-05T20:44:39.000Z"
+      },
+      {
+        "title": "MU raih kemenangan perdana di bawah Pochettino usai tekuk Coventry 3-1",
+        "link": "https://www.antaranews.com/berita/5901499/mu-raih-kemenangan-perdana-di-bawah-pochettino-usai-tekuk-coventry-3-1",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Manchester United akhirnya meraih kemenangan perdana di bawah asuhan Mauricio Pochettino usai menekuk Coventry City ...",
+        "published": "2026-12-05T20:42:25.000Z"
+      },
+      {
+        "title": "Tim Kevin Diks kena comeback 1-3 saat bertandang ke Bayer Leverkusen",
+        "link": "https://www.antaranews.com/berita/5901495/tim-kevin-diks-kena-comeback-1-3-saat-bertandang-ke-bayer-leverkusen",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Tim yang diperkuat bek Timnas Indonesia Kevin Diks, Borussia Moenchengladbach kena comeback 1-3 saat bertandang ke ...",
+        "published": "2026-12-05T20:36:36.000Z"
+      },
+      {
+        "title": "Rheza Danica raih podium, AHRT jaga peluang juara ARRC 2026",
+        "link": "https://www.antaranews.com/berita/5901491/rheza-danica-raih-podium-ahrt-jaga-peluang-juara-arrc-2026",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Pembalap Astra Honda Racing Team (AHRT) Rheza Danica Ahrens meraih podium ketiga pada balapan pertama putaran final ...",
+        "published": "2026-12-05T18:03:46.000Z"
+      },
+      {
+        "title": "Lavrov: Rusia tidak mengakui statistik Barat untuk korban di Ukraina",
+        "link": "https://www.antaranews.com/berita/5901487/lavrov-rusia-tidak-mengakui-statistik-barat-untuk-korban-di-ukraina",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Menteri Luar Negeri Rusia Sergey Lavrov, Sabtu (5/12) mengatakan Moskow tidak mengakui statistik yang disampaikan ...",
+        "published": "2026-12-05T18:01:14.000Z"
+      },
+      {
+        "title": "Sistem informasi pemerintah Yunani jadi sasaran serangan siber",
+        "link": "https://www.antaranews.com/berita/5901483/sistem-informasi-pemerintah-yunani-jadi-sasaran-serangan-siber",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Pemerintah Yunani sedang menyelidiki serangan siber yang menargetkan Sekretariat Jenderal Sistem Informasi dengan para ...",
+        "published": "2026-12-05T17:16:48.000Z"
+      },
+      {
+        "title": "Kanwil Ditjenpas Jabar razia Lapas Bekasi perkuat sinergi kamtib",
+        "link": "https://www.antaranews.com/berita/5901479/kanwil-ditjenpas-jabar-razia-lapas-bekasi-perkuat-sinergi-kamtib",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Kantor Wilayah Direktorat Jenderal Pemasyarakatan Jawa Barat mengelar razia gabungan di Lembaga Pemasyarakatan (Lapas) ...",
+        "published": "2026-12-05T17:10:46.000Z"
+      },
+      {
+        "title": "Presiden Suriah prioritaskan pemulihan perumahan dan ekonomi",
+        "link": "https://www.antaranews.com/berita/5901475/presiden-suriah-prioritaskan-pemulihan-perumahan-dan-ekonomi",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Presiden Suriah Ahmad al-Sharaa, Sabtu, mengatakan lebih dari 3 juta warga Suriah yang sebelumnya mengungsi di dalam ...",
+        "published": "2026-12-05T17:03:54.000Z"
+      },
+      {
+        "title": "Intel Inggris: AI berpotensi percepat pengembangan senjata berbahaya",
+        "link": "https://www.antaranews.com/berita/5901471/intel-inggris-ai-berpotensi-percepat-pengembangan-senjata-berbahaya",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Kepala badan intelijen luar negeri Inggris, MI6, Blaise Metreweli, Sabtu, memperingatkan bahwa kecerdasan buatan (AI) ...",
+        "published": "2026-12-05T16:52:51.000Z"
+      },
+      {
+        "title": "TNBTS sebut pendaki ilegal yang hilang di Semeru ditemukan meninggal",
+        "link": "https://www.antaranews.com/berita/5901467/tnbts-sebut-pendaki-ilegal-yang-hilang-di-semeru-ditemukan-meninggal",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Balai Besar Taman Nasional Bromo Tengger Semeru (TNBTS) menyatakan satu pendaki ilegal Gunung Semeru, Jawa Timur, yang ...",
+        "published": "2026-12-05T16:42:42.000Z"
+      }
+    ],
     "ekonomi": [
       {
         "title": "Mau beli motor listrik bekas? Periksa 8 hal ini sebelum deal",
