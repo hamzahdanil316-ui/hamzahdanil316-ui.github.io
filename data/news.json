@@ -1,11 +1,437 @@
 {
-  "updatedAt": "2026-12-21T04:07:05.800Z",
+  "updatedAt": "2026-12-21T12:36:59.591Z",
   "categories": {
-    "nasional": [],
-    "ekonomi": [],
-    "olahraga": [],
-    "teknologi": [],
-    "hiburan": [],
-    "dunia": []
+    "nasional": [
+      {
+        "title": "PalmCo salurkan Rp2,11 miliar bagi umat Kristiani sepanjang 2026",
+        "link": "https://www.antaranews.com/berita/5931392/palmco-salurkan-rp211-miliar-bagi-umat-kristiani-sepanjang-2026",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "PT Perkebunan Nusantara IV (PTPN IV) PalmCo menyalurkan bantuan tanggung jawab sosial dan lingkungan senilai Rp2,11 ...",
+        "published": "2026-12-21T12:35:58.000Z"
+      },
+      {
+        "title": "Pemkab Kuningan hadirkan layanan cepat tangani serangan hama",
+        "link": "https://www.antaranews.com/berita/5931386/pemkab-kuningan-hadirkan-layanan-cepat-tangani-serangan-hama",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Pemerintah Kabupaten Kuningan, Jawa Barat, menyediakan layanan bernama Gercep PHT untuk memudahkan petani melaporkan ...",
+        "published": "2026-12-21T12:32:18.000Z"
+      },
+      {
+        "title": "DEN bidik Indonesia punya cadangan penyangga energi pada 2035",
+        "link": "https://www.antaranews.com/berita/5931383/den-bidik-indonesia-punya-cadangan-penyangga-energi-pada-2035",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Dewan Energi Nasional (DEN) membidik Indonesia memiliki cadangan penyangga energi (CPE) pada 2035, dengan ...",
+        "published": "2026-12-21T12:31:31.000Z"
+      },
+      {
+        "title": "PLPI minta pemerintah jaga belanja produktif guna amankan pajak 2027",
+        "link": "https://www.antaranews.com/berita/5931380/plpi-minta-pemerintah-jaga-belanja-produktif-guna-amankan-pajak-2027",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Perkumpulan Lintas Profesi Indonesia (PLPI) meminta pemerintah menjaga belanja produktif, terutama yang dapat ...",
+        "published": "2026-12-21T12:31:16.000Z"
+      },
+      {
+        "title": "Dokter jelaskan teknologi koreksi mata minus tanpa flap",
+        "link": "https://www.antaranews.com/berita/5931377/dokter-jelaskan-teknologi-koreksi-mata-minus-tanpa-flap",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Perkembangan teknologi bedah refraktif memungkinkan koreksi mata minus dan silinder dilakukan tanpa pembuatan flap ...",
+        "published": "2026-12-21T12:27:36.000Z"
+      },
+      {
+        "title": "Bulog Ponorogo siapkan 580 ribu liter Minyakita",
+        "link": "https://www.antaranews.com/berita/5931374/bulog-ponorogo-siapkan-580-ribu-liter-minyakita",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Perum Bulog Kantor Cabang Ponorogo, Jawa Timur, menyiapkan pasokan 580 ribu liter minyak goreng Minyakita untuk ...",
+        "published": "2026-12-21T12:26:39.000Z"
+      },
+      {
+        "title": "Pemprov Papua arahkan lima kabupaten jadi pusat ekonomi baru di Papua",
+        "link": "https://www.antaranews.com/berita/5931371/pemprov-papua-arahkan-lima-kabupaten-jadi-pusat-ekonomi-baru-di-papua",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Pemerintah Provinsi (Pemprov) Papua melalui Badan Perencanaan Pembangunan, Riset, dan Inovasi Daerah (Bapperida) ...",
+        "published": "2026-12-21T12:25:36.000Z"
+      },
+      {
+        "title": "Belanda perkuat kendali nasional pengelolaan air atasi perubahan iklim",
+        "link": "https://www.antaranews.com/berita/5931368/belanda-perkuat-kendali-nasional-pengelolaan-air-atasi-perubahan-iklim",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Pemerintah Belanda berencana untuk lebih aktif dalam pengelolaan air seiring dengan meningkatnya risiko kekeringan, ...",
+        "published": "2026-12-21T12:24:10.000Z"
+      },
+      {
+        "title": "Mendes optimis program revitalisasi sekolah tambah semangat belajar",
+        "link": "https://www.antaranews.com/berita/5931365/mendes-optimis-program-revitalisasi-sekolah-tambah-semangat-belajar",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "Menteri Desa dan Pembangunan Daerah Tertinggal (Mendes PDT) Yandri Susanto mengaku optimistis program revitalisasi ...",
+        "published": "2026-12-21T12:23:20.000Z"
+      },
+      {
+        "title": "ASDP siapkan 16 kapal penyeberangan Bangka-Sumatera pada libur Nataru",
+        "link": "https://www.antaranews.com/berita/5931362/asdp-siapkan-16-kapal-penyeberangan-bangka-sumatera-pada-libur-nataru",
+        "source": "Berita Terkini - ANTARA News",
+        "summary": "PT Angkutan Sungai, Danau dan Penyeberangan (ASDP) Indonesia Ferry Cabang Bangka menyiapkan sebanyak 16 kapal untuk ...",
+        "published": "2026-12-21T12:22:14.000Z"
+      }
+    ],
+    "ekonomi": [
+      {
+        "title": "Daftar UMP & UMK Jabodetabek 2027, Bekasi tertinggi",
+        "link": "https://www.antaranews.com/berita/5923451/daftar-ump-umk-jabodetabek-2027-bekasi-tertinggi",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah telah menetapkan besaran Upah Minimum Provinsi (UMP) dan Upah Minimum Kabupaten/Kota (UMK) 2027 di sejumlah ...",
+        "published": "2026-12-16T05:35:17.000Z"
+      },
+      {
+        "title": "Daftar UMK Kalimantan Barat 2027, Ketapang tertinggi Rp3,8 juta",
+        "link": "https://www.antaranews.com/berita/5923445/daftar-umk-kalimantan-barat-2027-ketapang-tertinggi-rp38-juta",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah Provinsi Kalimantan Barat telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk 14 ...",
+        "published": "2026-12-16T05:28:51.000Z"
+      },
+      {
+        "title": "Daftar UMK Bali 2027, Badung tertinggi Rp4,9 juta",
+        "link": "https://www.antaranews.com/berita/5923442/daftar-umk-bali-2027-badung-tertinggi-rp49-juta",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah Provinsi Bali telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk seluruh wilayahnya. ...",
+        "published": "2026-12-16T05:25:57.000Z"
+      },
+      {
+        "title": "UMK DIY 2027 tembus Rp3 juta, ini daftar lengkapnya",
+        "link": "https://www.antaranews.com/berita/5923436/umk-diy-2027-tembus-rp3-juta-ini-daftar-lengkapnya",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah Daerah Istimewa Yogyakarta (DIY) telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk lima ...",
+        "published": "2026-12-16T05:22:42.000Z"
+      },
+      {
+        "title": "Daftar UMK Sulawesi Utara 2027, ini rincian tiap daerah",
+        "link": "https://www.antaranews.com/berita/5923421/daftar-umk-sulawesi-utara-2027-ini-rincian-tiap-daerah",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah Provinsi Sulawesi Utara telah menetapkan Upah Minimum Provinsi (UMP) 2027 sebesar Rp4.323.465 per bulan. ...",
+        "published": "2026-12-16T05:07:13.000Z"
+      },
+      {
+        "title": "Daftar UMK Kepulauan Riau 2027, Batam tertinggi Rp5,8 juta",
+        "link": "https://www.antaranews.com/berita/5923412/daftar-umk-kepulauan-riau-2027-batam-tertinggi-rp58-juta",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah Provinsi Kepulauan Riau (Kepri) telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk tujuh ...",
+        "published": "2026-12-16T05:03:36.000Z"
+      },
+      {
+        "title": "Daftar UMK Banten 2027, Cilegon tertinggi capai Rp5,9 juta",
+        "link": "https://www.antaranews.com/berita/5923406/daftar-umk-banten-2027-cilegon-tertinggi-capai-rp59-juta",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah Provinsi Banten resmi menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk delapan kabupaten dan ...",
+        "published": "2026-12-16T05:00:36.000Z"
+      },
+      {
+        "title": "Daftar lengkap UMK Sumatera Utara 2027 di 33 kabupaten/kota",
+        "link": "https://www.antaranews.com/berita/5923388/daftar-lengkap-umk-sumatera-utara-2027-di-33-kabupaten-kota",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah Provinsi Sumatera Utara telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk 23 ...",
+        "published": "2026-12-16T04:41:32.000Z"
+      },
+      {
+        "title": "Daftar UMK Kalimantan Timur 2027, Berau capai Rp4,6 juta",
+        "link": "https://www.antaranews.com/berita/5923229/daftar-umk-kalimantan-timur-2027-berau-capai-rp46-juta",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah Provinsi Kalimantan Timur (Kaltim) telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk ...",
+        "published": "2026-12-16T02:59:44.000Z"
+      },
+      {
+        "title": "Daftar UMK Kalimantan Utara 2027, Kabupaten Tarakan tertinggi",
+        "link": "https://www.antaranews.com/berita/5923205/daftar-umk-kalimantan-utara-2027-kabupaten-tarakan-tertinggi",
+        "source": "Ekonomi - ANTARA News",
+        "summary": "Pemerintah Provinsi Kalimantan Utara (Kaltara) telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk ...",
+        "published": "2026-12-16T02:47:43.000Z"
+      }
+    ],
+    "olahraga": [
+      {
+        "title": "Apa itu zone 2 cycling? Ini manfaat dan cara melakukannya",
+        "link": "https://www.antaranews.com/berita/5918647/apa-itu-zone-2-cycling-ini-manfaat-dan-cara-melakukannya",
+        "source": "Olahraga - ANTARA News",
+        "summary": "Bersepeda tidak selalu harus dilakukan dengan kecepatan tinggi atau mengayuh sekuat tenaga untuk mendapatkan manfaat ...",
+        "published": "2026-12-13T14:40:01.000Z"
+      },
+      {
+        "title": "Apakah Lakers akan tetap garang sepeninggalan LeBron James?",
+        "link": "https://www.antaranews.com/berita/5789169/apakah-lakers-akan-tetap-garang-sepeninggalan-lebron-james",
+        "source": "Olahraga - ANTARA News",
+        "summary": "Los Angeles Lakers memasuki musim NBA 2026/2027 dengan tantangan besar. Untuk pertama kalinya sejak musim 2018/2019, ...",
+        "published": "2026-10-15T11:57:25.000Z"
+      },
+      {
+        "title": "Sejauh mana langkah Oklahoma City Thunder di NBA musim 2026/2027",
+        "link": "https://www.antaranews.com/berita/5789149/sejauh-mana-langkah-oklahoma-city-thunder-di-nba-musim-2026-2027",
+        "source": "Olahraga - ANTARA News",
+        "summary": "Oklahoma City Thunder memasuki musim NBA 2026/2027 dengan misi besar untuk kembali merebut gelar juara. Setelah menjadi ...",
+        "published": "2026-10-15T11:53:19.000Z"
+      },
+      {
+        "title": "Melihat peluang San Antonio Spurs di NBA musim 2026/2027",
+        "link": "https://www.antaranews.com/berita/5789125/melihat-peluang-san-antonio-spurs-di-nba-musim-2026-2027",
+        "source": "Olahraga - ANTARA News",
+        "summary": "San Antonio Spurs bukan lagi sekadar tim muda yang sedang membangun masa depan. Setelah melaju hingga Final NBA 2026, ...",
+        "published": "2026-10-15T11:49:39.000Z"
+      },
+      {
+        "title": "Ini bedanya NBA dengan kompetisi basket lain",
+        "link": "https://www.antaranews.com/berita/5789053/ini-bedanya-nba-dengan-kompetisi-basket-lain",
+        "source": "Olahraga - ANTARA News",
+        "summary": "Bagi penonton yang baru mengikuti basket, NBA sering dianggap sebagai kompetisi basket paling berbeda dibandingkan ...",
+        "published": "2026-10-15T11:39:15.000Z"
+      },
+      {
+        "title": "Peluang sang juara bertahan New York Knicks di NBA 2026/2027",
+        "link": "https://www.antaranews.com/berita/5788957/peluang-sang-juara-bertahan-new-york-knicks-di-nba-2026-2027",
+        "source": "Olahraga - ANTARA News",
+        "summary": "New York Knicks akhirnya kembali ke puncak NBA setelah menunggu selama 53 tahun. Kini, Jalen Brunson dan kawan-kawan ...",
+        "published": "2026-10-15T11:16:53.000Z"
+      },
+      {
+        "title": "Melihat potensi Golden State Warriors di NBA musim 2026/2027",
+        "link": "https://www.antaranews.com/berita/5788937/melihat-potensi-golden-state-warriors-di-nba-musim-2026-2027",
+        "source": "Olahraga - ANTARA News",
+        "summary": "Golden State Warriors akan memasuki NBA 2026/2027 dengan satu pekerjaan besar, yaitu membuktikan bahwa peluang juara ...",
+        "published": "2026-10-15T11:13:33.000Z"
+      },
+      {
+        "title": "Sejauh mana duet Ant & Ball membawa Timberwolves di NBA 2026/2027",
+        "link": "https://www.antaranews.com/berita/5788877/sejauh-mana-duet-ant-ball-membawa-timberwolves-di-nba-2026-2027",
+        "source": "Olahraga - ANTARA News",
+        "summary": "Minnesota Timberwolves memasuki musim NBA 2026/2027 dengan wajah baru dan ambisi yang semakin besar. Kehadiran LaMelo ...",
+        "published": "2026-10-15T11:02:01.000Z"
+      },
+      {
+        "title": "Jadwal IBL All-Indonesian 2026 lengkap: Grup hingga final",
+        "link": "https://www.antaranews.com/berita/5788845/jadwal-ibl-all-indonesian-2026-lengkap-grup-hingga-final",
+        "source": "Olahraga - ANTARA News",
+        "summary": "IBL All-Indonesian 2026 siap menjadi panggung persaingan pemain lokal sebelum kompetisi Indonesian Basketball League ...",
+        "published": "2026-10-15T10:55:16.000Z"
+      },
+      {
+        "title": "Mengenal NBA Cup, kompetisi yang hadir di tengah musim",
+        "link": "https://www.antaranews.com/berita/5787853/mengenal-nba-cup-kompetisi-yang-hadir-di-tengah-musim",
+        "source": "Olahraga - ANTARA News",
+        "summary": "Bagi penggemar NBA, bulan November biasanya identik dengan satu fase musim yang masih cukup panjang. Regular season ...",
+        "published": "2026-10-15T06:24:08.000Z"
+      }
+    ],
+    "teknologi": [
+      {
+        "title": "Huawei Watch D3 sudah hadir di Indonesia, ini spesifikasi dan fiturnya",
+        "link": "https://www.antaranews.com/berita/5918783/huawei-watch-d3-sudah-hadir-di-indonesia-ini-spesifikasi-dan-fiturnya",
+        "source": "Tekno - ANTARA News",
+        "summary": "Huawei Watch D3 menjadi salah satu smartwatch terbaru Huawei yang menarik perhatian karena membawa kemampuan pemantauan ...",
+        "published": "2026-12-13T16:06:30.000Z"
+      },
+      {
+        "title": "Huawei Watch D3 punya 7 fitur unggulan, bisa pantau tensi 24 Jam",
+        "link": "https://www.antaranews.com/berita/5918767/huawei-watch-d3-punya-7-fitur-unggulan-bisa-pantau-tensi-24-jam",
+        "source": "Tekno - ANTARA News",
+        "summary": "Huawei Watch D3 menjadi salah satu smartwatch yang menarik perhatian karena mengusung teknologi pemantauan tekanan ...",
+        "published": "2026-12-13T15:53:24.000Z"
+      },
+      {
+        "title": "10 perbedaan GTA VI dan GTA V, dari grafis hingga gameplay",
+        "link": "https://www.antaranews.com/berita/5918743/10-perbedaan-gta-vi-dan-gta-v-dari-grafis-hingga-gameplay",
+        "source": "Tekno - ANTARA News",
+        "summary": "Setelah penantian selama lebih dari 13 tahun, Grand Theft Auto VI (GTA VI) akhirnya resmi dirilis pada 19 November ...",
+        "published": "2026-12-13T15:43:56.000Z"
+      },
+      {
+        "title": "9 lokasi GTA VI yang terinspirasi dari tempat nyata di Florida",
+        "link": "https://www.antaranews.com/berita/5918727/9-lokasi-gta-vi-yang-terinspirasi-dari-tempat-nyata-di-florida",
+        "source": "Tekno - ANTARA News",
+        "summary": "Grand Theft Auto VI (GTA VI) resmi dirilis pada 19 November 2026 untuk PlayStation 5 dan Xbox Series X|S. Gim terbaru ...",
+        "published": "2026-12-13T15:35:14.000Z"
+      },
+      {
+        "title": "8 Easter egg dan misteri tersembunyi di GTA VI, ada Bigfoot!",
+        "link": "https://www.antaranews.com/berita/5918723/8-easter-egg-dan-misteri-tersembunyi-di-gta-vi-ada-bigfoot",
+        "source": "Tekno - ANTARA News",
+        "summary": "Grand Theft Auto VI (GTA VI) resmi dirilis pada 19 November 2026 untuk PlayStation 5 dan Xbox Series X|S. Gim terbaru ...",
+        "published": "2026-12-13T15:30:27.000Z"
+      },
+      {
+        "title": "Mengapa kacamata pintar bisa bikin pusing? Ini 4 penyebabnya",
+        "link": "https://www.antaranews.com/berita/5917951/mengapa-kacamata-pintar-bisa-bikin-pusing-ini-4-penyebabnya",
+        "source": "Tekno - ANTARA News",
+        "summary": "Perkembangan teknologi menghadirkan berbagai perangkat yang semakin praktis untuk menunjang aktivitas sehari-hari. ...",
+        "published": "2026-12-13T03:53:46.000Z"
+      },
+      {
+        "title": "Cara mengubah status perkawinan dan pekerjaan di KTP, ini syaratnya",
+        "link": "https://www.antaranews.com/berita/5913911/cara-mengubah-status-perkawinan-dan-pekerjaan-di-ktp-ini-syaratnya",
+        "source": "Tekno - ANTARA News",
+        "summary": "Kartu Tanda Penduduk elektronik (KTP-el) merupakan dokumen identitas resmi yang memuat berbagai informasi pribadi, ...",
+        "published": "2026-12-11T00:44:09.000Z"
+      },
+      {
+        "title": "Marak penipuan lewat WhatsApp, begini 6 cara lindungi akun dari hacker",
+        "link": "https://www.antaranews.com/berita/5913879/marak-penipuan-lewat-whatsapp-begini-6-cara-lindungi-akun-dari-hacker",
+        "source": "Tekno - ANTARA News",
+        "summary": "Sebagai aplikasi pesan instan paling populer, WhatsApp sering menjadi incaran peretas untuk mencuri data pribadi hingga ...",
+        "published": "2026-12-11T00:21:52.000Z"
+      },
+      {
+        "title": "Huawei MatePad Pro 12 inci hadir di Indonesia, ini spek dan harganya",
+        "link": "https://www.antaranews.com/berita/5908583/huawei-matepad-pro-12-inci-hadir-di-indonesia-ini-spek-dan-harganya",
+        "source": "Tekno - ANTARA News",
+        "summary": "Huawei resmi memperkenalkan tablet flagship terbarunya, Huawei MatePad Pro 12 inci, untuk pasar Indonesia. Perangkat ...",
+        "published": "2026-12-09T01:16:28.000Z"
+      },
+      {
+        "title": "Huawei Watch 6 Rilis di Indonesia, ini spesifikasi dan harganya",
+        "link": "https://www.antaranews.com/berita/5908563/huawei-watch-6-rilis-di-indonesia-ini-spesifikasi-dan-harganya",
+        "source": "Tekno - ANTARA News",
+        "summary": "Huawei kembali memperluas lini perangkat wearable di Indonesia dengan menghadirkan Huawei Watch 6 Series. Seri ...",
+        "published": "2026-12-09T01:06:52.000Z"
+      }
+    ],
+    "hiburan": [
+      {
+        "title": "IMAX vs Infinity Vision, apa bedanya untuk Avengers: Doomsday?",
+        "link": "https://www.antaranews.com/berita/5921135/imax-vs-infinity-vision-apa-bedanya-untuk-avengers-doomsday",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Persaingan teknologi layar bioskop kembali menjadi perhatian menjelang penayangan film terbaru Marvel Studios, ...",
+        "published": "2026-12-14T23:01:19.000Z"
+      },
+      {
+        "title": "Harga tiket konser L'Arc-en-Ciel Jakarta 2027, mulai Rp1,75 juta",
+        "link": "https://www.antaranews.com/berita/5917983/harga-tiket-konser-larc-en-ciel-jakarta-2027-mulai-rp175-juta",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Kabar gembira bagi penggemar musik rock Jepang, L'Arc-en-Ciel atau yang akrab disapa Laruku, dipastikan akan ...",
+        "published": "2026-12-13T04:21:48.000Z"
+      },
+      {
+        "title": "Dari Mariah Carey hingga Wham, ini 7 lagu Natal terpopuler",
+        "link": "https://www.antaranews.com/berita/5901555/dari-mariah-carey-hingga-wham-ini-7-lagu-natal-terpopuler",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Setiap memasuki bulan Desember, sejumlah lagu Natal mulai terdengar di kafe, pusat perbelanjaan, dan radio. Beberapa ...",
+        "published": "2026-12-05T23:40:40.000Z"
+      },
+      {
+        "title": "Song Hye Kyo dan Gong Yoo perdana satu drama, ini sinopsis \"Tantara\"",
+        "link": "https://www.antaranews.com/berita/5895559/song-hye-kyo-dan-gong-yoo-perdana-satu-drama-ini-sinopsis-tantara",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Pertemuan Song Hye Kyo dan Gong Yoo dalam satu drama menjadi salah satu daya tarik utama “Tantara”. Untuk ...",
+        "published": "2026-12-03T04:38:49.000Z"
+      },
+      {
+        "title": "Daftar 5 drakor terbaru Desember 2026, ada \"Signal 2\" dan \"Tantara\"",
+        "link": "https://www.antaranews.com/berita/5895535/daftar-5-drakor-terbaru-desember-2026-ada-signal-2-dan-tantara",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Memasuki penutup tahun 2026, ada sejumlah drama Korea terbaru yang siap hadir dengan cerita yang beragam, mulai dari ...",
+        "published": "2026-12-03T04:29:26.000Z"
+      },
+      {
+        "title": "Mengenal Malabot Tumbe, tradisi adat pengantaran telur Maleo",
+        "link": "https://www.antaranews.com/berita/5890735/mengenal-malabot-tumbe-tradisi-adat-pengantaran-telur-maleo",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Indonesia memiliki beragam tradisi adat yang diwariskan secara turun-temurun. Salah satunya adalah Malabot Tumbe, ...",
+        "published": "2026-12-01T09:06:01.000Z"
+      },
+      {
+        "title": "Unik! Claresta Taufan dilamar kekasih saat menyelam di Lombok",
+        "link": "https://ramadhan.antaranews.com/berita/5887251/unik-claresta-taufan-dilamar-kekasih-saat-menyelam-di-lombok",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Kabar bahagia datang dari aktris Claresta Taufan. Ia resmi bertunangan dengan kekasihnya, Florian Jacques, setelah ...",
+        "published": "2026-11-30T00:42:20.000Z"
+      },
+      {
+        "title": "Siapa Maxx Morando? Ini profil dan kisah cintanya dengan Miley Cyrus",
+        "link": "https://www.antaranews.com/berita/5887247/siapa-maxx-morando-ini-profil-dan-kisah-cintanya-dengan-miley-cyrus",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Nama Maxx Morando belakangan menjadi perhatian publik setelah resmi menikahi penyanyi internasional Miley Cyrus. Sosok ...",
+        "published": "2026-11-30T00:26:59.000Z"
+      },
+      {
+        "title": "Artis-artis ini ternyata dulunya pesepak bola",
+        "link": "https://www.antaranews.com/berita/5854315/artis-artis-ini-ternyata-dulunya-pesepak-bola",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Dunia hiburan dan sepak bola ternyata punya hubungan yang cukup dekat. Sejumlah artis Hollywood hingga musisi ...",
+        "published": "2026-11-14T11:09:42.000Z"
+      },
+      {
+        "title": "Kenapa mayoritas film di Indonesia rilis hari Kamis? Ini alasannya",
+        "link": "https://www.antaranews.com/berita/5853267/kenapa-mayoritas-film-di-indonesia-rilis-hari-kamis-ini-alasannya",
+        "source": "Hiburan - ANTARA News",
+        "summary": "Pernahkah Anda memperhatikan bahwa banyak film Indonesia mulai tayang di bioskop pada hari Kamis? Mulai dari film ...",
+        "published": "2026-11-14T00:16:36.000Z"
+      }
+    ],
+    "dunia": [
+      {
+        "title": "Sejarah Liberia, negara yang awalnya jadi pemukiman mantan budak AS",
+        "link": "https://www.antaranews.com/berita/5922119/sejarah-liberia-negara-yang-awalnya-jadi-pemukiman-mantan-budak-as",
+        "source": "Dunia - ANTARA News",
+        "summary": "Liberia merupakan salah satu negara di Afrika Barat yang memiliki hubungan sejarah cukup erat dengan Amerika Serikat. ...",
+        "published": "2026-12-15T09:48:17.000Z"
+      },
+      {
+        "title": "Tradisi menghormati anjing masyarakat Nepal dalam festival Kukur Tihar",
+        "link": "https://www.antaranews.com/berita/5922014/tradisi-menghormati-anjing-masyarakat-nepal-dalam-festival-kukur-tihar",
+        "source": "Dunia - ANTARA News",
+        "summary": "Nepal memiliki festival unik yang memberikan penghormatan khusus kepada salah satu hewan yang paling dekat dengan ...",
+        "published": "2026-12-15T09:22:30.000Z"
+      },
+      {
+        "title": "Selain Thailand, negara-negara ini ternyata juga tidak pernah dijajah",
+        "link": "https://www.antaranews.com/berita/5921264/selain-thailand-negara-negara-ini-ternyata-juga-tidak-pernah-dijajah",
+        "source": "Dunia - ANTARA News",
+        "summary": "Thailand dikenal sebagai salah satu negara di Asia Tenggara yang berhasil mempertahankan kemerdekaannya dan tidak ...",
+        "published": "2026-12-15T02:32:55.000Z"
+      },
+      {
+        "title": "Para pemimpin dunia ini ternyata juga pernah disadap",
+        "link": "https://www.antaranews.com/berita/5832615/para-pemimpin-dunia-ini-ternyata-juga-pernah-disadap",
+        "source": "Dunia - ANTARA News",
+        "summary": "Kasus dugaan penyadapan terhadap Presiden Prabowo Subianto oleh mantan Kapolri Jenderal Listyo Sigit Prabowo menjadi ...",
+        "published": "2026-11-04T15:23:41.000Z"
+      },
+      {
+        "title": "Prancis dilanda gelombang protes parah, apa yang jadi penyebabnya?",
+        "link": "https://www.antaranews.com/berita/5803645/prancis-dilanda-gelombang-protes-parah-apa-yang-jadi-penyebabnya",
+        "source": "Dunia - ANTARA News",
+        "summary": "Prancis dilanda gelombang demonstrasi besar-besaran yang berujung kerusuhan di sejumlah kota pada pertengahan Oktober ...",
+        "published": "2026-10-22T01:31:19.000Z"
+      },
+      {
+        "title": "Kerusuhan meluas ke Milan, ini yang jadi penyebabnya",
+        "link": "https://www.antaranews.com/berita/5803633/kerusuhan-meluas-ke-milan-ini-yang-jadi-penyebabnya",
+        "source": "Dunia - ANTARA News",
+        "summary": "Kerusuhan yang melanda sejumlah kota di Prancis pada pertengahan Oktober 2026 menjadi bagian dari gelombang demonstrasi ...",
+        "published": "2026-10-22T01:27:34.000Z"
+      },
+      {
+        "title": "Siapa itu Houthi dan mengapa mereka menyerang Arab Saudi?",
+        "link": "https://www.antaranews.com/berita/5788769/siapa-itu-houthi-dan-mengapa-mereka-menyerang-arab-saudi",
+        "source": "Dunia - ANTARA News",
+        "summary": "Kelompok Houthi kembali menjadi sorotan setelah melancarkan serangkaian serangan rudal dan drone ke wilayah Arab Saudi ...",
+        "published": "2026-10-15T10:37:24.000Z"
+      },
+      {
+        "title": "Benarkah di Arab Saudi libur hari Jumat? Begini fakta dan sejarahnya",
+        "link": "https://www.antaranews.com/berita/5784853/benarkah-di-arab-saudi-libur-hari-jumat-begini-fakta-dan-sejarahnya",
+        "source": "Dunia - ANTARA News",
+        "summary": "Hari Jumat memiliki posisi yang istimewa bagi umat Islam. Tidak heran jika muncul anggapan bahwa negara-negara dengan ...",
+        "published": "2026-10-14T01:25:07.000Z"
+      },
+      {
+        "title": "Profil Siti Hasmah, istri Mahathir yang wafat di usia 100 tahun",
+        "link": "https://www.antaranews.com/berita/5765403/profil-siti-hasmah-istri-mahathir-yang-wafat-di-usia-100-tahun",
+        "source": "Dunia - ANTARA News",
+        "summary": "Kabar duka datang dari Malaysia. Tun Dr Siti Hasmah Mohamad Ali, istri mantan Perdana Menteri Malaysia Tun Dr Mahathir ...",
+        "published": "2026-09-30T14:02:25.000Z"
+      },
+      {
+        "title": "Kerja sama bilateral: Pengertian, tujuan, dan contohnya",
+        "link": "https://www.antaranews.com/berita/5740309/kerja-sama-bilateral-pengertian-tujuan-dan-contohnya",
+        "source": "Dunia - ANTARA News",
+        "summary": "Kerja sama bilateral merupakan hubungan kerja sama yang dilakukan oleh dua negara untuk mencapai kepentingan bersama. ...",
+        "published": "2026-09-14T11:09:40.000Z"
+      }
+    ]
   }
 }
